@@ -2,6 +2,7 @@
 import { useNavigate, useParams } from "react-router-dom";
 import { NavBar } from "./NavBar";
 import { Footer } from "./Footer";
+import ImageSlider from "./ImageSlider.jsx";
 import "./ProjectDetail.css";
 import {
   BarChart, Bar, LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer
@@ -215,7 +216,7 @@ export default function ProjectDetail() {
                     <th>Torque (Nm)</th>
                     <th>0-100 km/h</th>
                     <th>Top Speed</th>
-                    <th>Transmission</th>
+                    <th>Transmission/Gear</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -521,7 +522,7 @@ export default function ProjectDetail() {
             </section>
           )}
 
-          {/* Gallery */}
+          {/* Gallery
           {activeTab === "Gallery" && project.gallery && (
             <section className="tab-pane">
               <h2>Photo Gallery</h2>
@@ -540,18 +541,48 @@ export default function ProjectDetail() {
                 </button>
               </div>
 
-              <div className="gallery-grid">
-                {(selectedGallery === "exterior"
-                  ? project.gallery.exterior
-                  : project.gallery.interior
-                )?.map((img, i) => (
-                  <div key={i} className="gallery-item">
-                    <img src={img} alt={`Gallery ${i}`} />
-                  </div>
-                ))}
-              </div>
+              {selectedGallery === "exterior" && project.gallery.exterior && (
+                <ImageSlider images={project.gallery.exterior} />
+              )}
+
+              {selectedGallery === "interior" && project.gallery.interior && (
+                <ImageSlider images={project.gallery.interior} />
+              )}
             </section>
-          )}
+          )} */}
+
+          {/* Gallery */}
+{activeTab === "Gallery" && project.gallery && (
+  <section className="tab-pane">
+    <h2>Photo Gallery</h2>
+
+    <div className="gallery-tabs">
+      <button
+        className={`gallery-tab ${selectedGallery === "exterior" ? "active" : ""}`}
+        onClick={() => setSelectedGallery("exterior")}
+      >
+        Exterior
+      </button>
+      <button
+        className={`gallery-tab ${selectedGallery === "interior" ? "active" : ""}`}
+        onClick={() => setSelectedGallery("interior")}
+      >
+        Interior
+      </button>
+    </div>
+
+    {/* SLIDER */}
+    {selectedGallery === "exterior" &&
+      project.gallery.exterior?.length > 0 && (
+        <ImageSlider images={project.gallery.exterior} />
+      )}
+
+    {selectedGallery === "interior" &&
+      project.gallery.interior?.length > 0 && (
+        <ImageSlider images={project.gallery.interior} />
+      )}
+  </section>
+)}
 
           {/* Compare */}
           {activeTab === "Compare" && project.comparison && (

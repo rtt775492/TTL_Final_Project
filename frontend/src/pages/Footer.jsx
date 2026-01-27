@@ -12,7 +12,7 @@ export function Footer() {
           <p>Building the future of mobility with innovative solutions and sustainable practices.</p>
         </div>
 
-        <div className="footer-section">
+        <div className="footer-section quick-links">
           <h4>Quick Links</h4>
           <ul>
             <li><a href="#projects">Projects</a></li>

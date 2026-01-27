@@ -1,5 +1,6 @@
 import {useNavigate} from "react-router-dom";
 import {logout} from "../auth/auth.js";
+import { MdLogout } from "react-icons/md";
 import "./NavBar.css";
 
 export function NavBar(){
@@ -27,6 +28,7 @@ export function NavBar(){
         </div>
 
         <button className="logout-btn" onClick={handleLogout}>
+          <MdLogout size={18} style={{ marginRight: "6px" }} />
           Logout
         </button>
       </div>

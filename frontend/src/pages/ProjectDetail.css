@@ -44,7 +44,7 @@
   grid-template-columns: 1fr 1fr;
   gap: 60px;
   align-items: center;
-  margin-bottom: 50px;
+  /* margin-bottom: 5px; */
   padding-bottom: 40px;
   border-bottom: 2px solid #e8e8e8;
 }
@@ -138,16 +138,25 @@
   margin: 40px 0 30px 0;
   border-bottom: 2px solid #e8e8e8;
   padding-bottom: 0;
+   padding-top: 8px;
+   margin-top: 20px; 
 }
 
-.tabs-nav {
+/* .tabs-nav {
   display: flex;
   gap: 0;
   overflow-x: auto;
   flex-wrap: wrap;
+} */
+
+.tabs-nav {
+  display: flex;
+  gap: 0;
+  flex-wrap: nowrap;        
+  overflow: hidden;         
 }
 
-.tab-btn {
+/* .tab-btn {
   background: none;
   border: none;
   padding: 16px 20px;
@@ -160,6 +169,41 @@
   white-space: nowrap;
   position: relative;
   bottom: -2px;
+} */
+
+.tab-btn {
+  background: none;
+  border: none;
+  /* padding: 14px 8px; */
+  padding: 10px 8px 8px ;
+  font-size: 14px;
+  font-weight: 600;
+  color: #666;
+  cursor: pointer;
+  border-bottom: 3px solid transparent;
+  transition: all 0.3s;
+  position: relative;
+  
+
+  flex: 1;
+  min-width: 0;
+  text-align: center;
+
+  white-space: normal;       /* ✅ allow text wrapping */
+  line-height: 1.25;         /* cleaner 2-line spacing */
+  word-break: break-word;    /* safety for long words */
+}
+
+.tab-btn::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;            /* ✅ full tab width */
+  height: 3px;
+  background: transparent;
+  transition: background 0.3s;
+  
 }
 
 .tab-btn:hover {
@@ -304,7 +348,7 @@
 
 .data-table .price {
   font-weight: 700;
-  color: #ff6b35;
+  color: #00b118;
 }
 
 .comparison-table .highlight-row {
@@ -426,7 +470,7 @@
 .gallery-tabs {
   display: flex;
   gap: 12px;
-  margin-bottom: 24px;
+  margin-bottom: 16px;
 }
 
 .gallery-tab {
@@ -690,4 +734,13 @@
     padding: 10px 16px;
     font-size: 13px;
   }
+}
+
+.tab-pane {
+  padding: 20px 0;
+}
+
+/* Specifically for gallery */
+.tab-pane .slider-container {
+  margin-top: 20px;
 }

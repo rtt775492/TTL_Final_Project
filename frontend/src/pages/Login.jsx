@@ -9,9 +9,11 @@ export default function Login() {
   const [password, setPassword] = useState("");
   const [showPopup, setShowPopup] = useState(false);
   const [popupMessage, setPopupMessage] = useState("");
+  const [loading, setLoading] = useState(false);
   const nav = useNavigate();
 
   const handleLogin = async () => {
+    setLoading(true); // show loader
     const success = await login(email, password);  
     if (success) {
       let userRole = "Guest";
@@ -31,6 +33,7 @@ export default function Login() {
       }, 2000);
     } else {
       alert("Invalid credentials");
+      setLoading(false); // hide loader
     }
   };
 
@@ -54,10 +57,17 @@ export default function Login() {
           onChange={e => setPassword(e.target.value)}
         />
 
-        <button className="login-btn" onClick={handleLogin}>
-          Login
+        <button className="login-btn" onClick={handleLogin} disabled={loading}>
+          {loading ? "Logging in..." : "Login"}
         </button>
       </div>
+
+      {/* LOADER OVERLAY */}
+      {loading && (
+        <div className="loader-overlay">
+          <div className="loader"></div>
+        </div>
+      )}
 
     </div>
   );

@@ -52,11 +52,11 @@
         "transmissionOptions": ["Manual", "Automatic (AMT)", "Automatic (Torque Converter - EV)"]
       },
       "variants": [
-        { "name": "XE", "fuel": "Petrol", "transmission": "Manual", "mileage": "18 kmpl", "price": "₹7.99L" },
-        { "name": "XE", "fuel": "Diesel", "transmission": "Manual", "mileage": "20 kmpl", "price": "₹8.99L" },
-        { "name": "XM", "fuel": "Petrol", "transmission": "Automatic", "mileage": "17 kmpl", "price": "₹9.49L" },
-        { "name": "XZ+", "fuel": "Diesel", "transmission": "Automatic", "mileage": "19 kmpl", "price": "₹11.99L" },
-        { "name": "EV", "fuel": "Electric", "transmission": "Automatic", "mileage": "390 km/charge", "price": "₹14.99L" }
+        { "name": "XE", "fuel": "Petrol", "transmission": "Manual", "mileage": "18 kmpl", "price": 7.99 },
+        { "name": "XE", "fuel": "Diesel", "transmission": "Manual", "mileage": "20 kmpl", "price": 8.99 },
+        { "name": "XM", "fuel": "Petrol", "transmission": "Automatic", "mileage": "17 kmpl", "price": 9.49 },
+        { "name": "XZ+", "fuel": "Diesel", "transmission": "Automatic", "mileage": "19 kmpl", "price": 11.99 },
+        { "name": "EV", "fuel": "Electric", "transmission": "Automatic", "mileage": "390 km/charge", "price": 14.99 }
       ],
       "specifications": {
         "engine": [
@@ -142,23 +142,27 @@
         ]
       },
       "gallery": {
-        "exterior": [
-          "https://via.placeholder.com/400x300?text=Nexon+Front",
-          "https://via.placeholder.com/400x300?text=Nexon+Side",
-          "https://via.placeholder.com/400x300?text=Nexon+Rear",
-          "https://via.placeholder.com/400x300?text=Nexon+Top"
-        ],
         "interior": [
-          "https://via.placeholder.com/400x300?text=Nexon+Dashboard",
-          "https://via.placeholder.com/400x300?text=Nexon+Seats",
-          "https://via.placeholder.com/400x300?text=Nexon+Interior",
-          "https://via.placeholder.com/400x300?text=Nexon+Boot"
+          "https://cars.tatamotors.bt/images/nexon/features/grand-floor-console.avif",
+          "https://cars.tatamotors.bt/images/nexon/features/grand-central-console.jpg",
+          "https://cars.tatamotors.bt/images/nexon/features/three-tone-dashboard-1.avif",
+          "https://via.placeholder.com/800x500?text=Tata+Nexon+Exterior+Top"
+        ],
+        "exterior": [
+          "https://s7ap1.scene7.com/is/image/tatamotors/CarbonBlack-0?$PO-750-500-S$&fit=crop&fmt=avif-alpha",
+          "https://s7ap1.scene7.com/is/image/tatamotors/x-factor-led-taillamp-new?$TT-614-400-S$&fit=crop&fmt=avif-alpha",
+          "https://s7ap1.scene7.com/is/image/tatamotors/alloy-wheels-7?$TT-614-400-S$&fit=crop&fmt=avif-alpha",
+          "https://cars.tatamotors.bt/images/nexon/color/4_Nexon-Colour-Banner.jpg"
         ]
       },
       "comparison": [
         { "model": "Tata Nexon", "price": "7.99L", "mileage": 18, "safety": 90, "power": 120, "features": 85 },
         { "model": "Maruti Brezza", "price": "8.49L", "mileage": 17, "safety": 85, "power": 100, "features": 75 },
-        { "model": "Hyundai Venue", "price": "7.42L", "mileage": 16, "safety": 80, "power": 95, "features": 70 }
+        { "model": "Hyundai Venue", "price": "7.42L", "mileage": 16, "safety": 80, "power": 95, "features": 70 },
+        { "model": "Kia Sonet", "price": "7.99L", "mileage": 18, "safety": 82, "power": 120, "features": 80 },
+        { "model": "Mahindra XUV300", "price": "7.99L", "mileage": 17, "safety": 88, "power": 130, "features": 78 },
+        { "model": "Toyota Urban Cruiser", "price": "8.40L", "mileage": 17, "safety": 84, "power": 103, "features": 72 },
+        { "model": "Skoda Kushaq", "price": "10.89L", "mileage": 18, "safety": 86, "power": 115, "features": 82 }
       ],
       "dealers": [
         { "city": "Mumbai", "name": "Tata Motors - Andheri", "address": "Andheri, Mumbai", "phone": "+91-22-1234-5678", "hours": "10:00 AM - 7:00 PM" },
@@ -211,9 +215,9 @@
         "transmissionOptions": ["Manual", "Automatic (AMT)"]
       },
       "variants": [
-        { "name": "Pure", "fuel": "Petrol", "transmission": "Manual", "mileage": "19 kmpl", "price": "₹5.49L" },
-        { "name": "Pure", "fuel": "CNG", "transmission": "Manual", "mileage": "24 km/kg", "price": "₹6.49L" },
-        { "name": "Adventure", "fuel": "Petrol", "transmission": "Automatic", "mileage": "18 kmpl", "price": "₹7.29L" }
+        { "name": "Pure", "fuel": "Petrol", "transmission": "Manual", "mileage": "19 kmpl", "price": 5.49 },
+        { "name": "Pure", "fuel": "CNG", "transmission": "Manual", "mileage": "24 km/kg", "price": 6.49 },
+        { "name": "Adventure", "fuel": "Petrol", "transmission": "Automatic", "mileage": "18 kmpl", "price": 7.29 }
       ],
       "specifications": {
         "engine": [
@@ -279,23 +283,26 @@
         ]
       },
       "gallery": {
-        "exterior": [
-          "https://via.placeholder.com/400x300?text=Punch+Front",
-          "https://via.placeholder.com/400x300?text=Punch+Side",
-          "https://via.placeholder.com/400x300?text=Punch+Rear",
-          "https://via.placeholder.com/400x300?text=Punch+Top"
-        ],
         "interior": [
-          "https://via.placeholder.com/400x300?text=Punch+Dashboard",
-          "https://via.placeholder.com/400x300?text=Punch+Seats",
-          "https://via.placeholder.com/400x300?text=Punch+Interior",
-          "https://via.placeholder.com/400x300?text=Punch+Boot"
+          "https://cars.tatamotors.lk/images/punch/gallery/gallery2.webp",
+          "https://cars.tatamotors.lk/images/punch/gallery/gallery3.webp",
+          "https://cars.tatamotors.lk/images/punch/gallery/gallery5.webp",
+          "https://cars.tatamotors.lk/images/punch/gallery/gallery6.webp"
+        ],
+        "exterior": [
+          "https://cars.tatamotors.lk/images/punch/gallery/gallery9.webp",
+          "https://cars.tatamotors.lk/images/punch/gallery/gallery10.webp",
+          "https://cars.tatamotors.lk/images/punch/gallery/gallery7.webp",
+          "https://cars.tatamotors.lk/images/punch/gallery/gallery7.webp"
         ]
       },
       "comparison": [
         { "model": "Tata Punch", "price": "5.49L", "mileage": 19, "safety": 75, "power": 86, "features": 65 },
         { "model": "Maruti S-Presso", "price": "4.85L", "mileage": 23, "safety": 70, "power": 68, "features": 60 },
-        { "model": "Renault Kwid", "price": "5.00L", "mileage": 22, "safety": 72, "power": 72, "features": 62 }
+        { "model": "Renault Kwid", "price": "5.00L", "mileage": 22, "safety": 72, "power": 72, "features": 62 },
+        { "model": "Hyundai Exter", "price": "6.00L", "mileage": 19, "safety": 78, "power": 83, "features": 70 },
+        { "model": "Citroen C3", "price": "5.99L", "mileage": 19, "safety": 74, "power": 82, "features": 68 },
+        { "model": "Maruti Ignis", "price": "5.84L", "mileage": 20, "safety": 73, "power": 83, "features": 67 }
       ],
       "dealers": [
         { "city": "Mumbai", "name": "Tata Motors - Punch Mumbai", "address": "Andheri, Mumbai", "phone": "+91-22-1234-5678", "hours": "10:00 AM - 7:00 PM" },
@@ -337,9 +344,9 @@
     "transmissionOptions": ["Manual", "Automatic"]
   },
   "variants": [
-    { "name": "XE", "fuel": "Diesel", "transmission": "Manual", "mileage": "16.8 kmpl", "price": "₹15.49L" },
-    { "name": "XZ", "fuel": "Diesel", "transmission": "Manual", "mileage": "16.8 kmpl", "price": "₹18.29L" },
-    { "name": "XZA+", "fuel": "Diesel", "transmission": "Automatic", "mileage": "16.5 kmpl", "price": "₹22.49L" }
+    { "name": "XE", "fuel": "Diesel", "transmission": "Manual", "mileage": "16.8 kmpl", "price": 15.49 },
+    { "name": "XZ", "fuel": "Diesel", "transmission": "Manual", "mileage": "16.8 kmpl", "price": 18.29 },
+    { "name": "XZA+", "fuel": "Diesel", "transmission": "Automatic", "mileage": "16.5 kmpl", "price": 22.49 }
   ],
   "specifications": {
     "engine": [
@@ -354,11 +361,39 @@
       "bootSpace": "425L"
     }
   },
+  "gallery": {
+        "interior": [
+          "https://s7ap1.scene7.com/is/image/tatamotors/interiors?$TT-614-400-S$&fit=crop&fmt=avif-alpha",
+          "https://s7ap1.scene7.com/is/image/tatamotors/sunroof-6?$BA-1920-925-S$&fit=crop&fmt=avif-alpha",
+          "https://s7ap1.scene7.com/is/image/tatamotors/angular?$TT-614-400-D$&fit=crop&fmt=avif-alpha",
+          "https://s7ap1.scene7.com/is/image/tatamotors/adas-1?$TT-614-420-S$&fit=crop&fmt=avif-alpha"
+        ],
+        "exterior": [
+          "https://s7ap1.scene7.com/is/image/tatamotors/front-new?$TT-614-420-S$&fit=crop&fmt=avif-alpha",
+          "https://s7ap1.scene7.com/is/image/tatamotors/alloywheel?$TT-614-420-S$&fit=crop&fmt=avif-alpha",
+          "https://s7ap1.scene7.com/is/image/tatamotors/rear-13?$TT-614-400-D$&fit=crop&fmt=avif-alpha",
+          "https://s7ap1.scene7.com/is/image/tatamotors/harrier-3?$BA-1920-925-D$&fit=crop&fmt=avif-alpha"
+        ]
+      },
+  "comparison": [
+  { "model": "Tata Harrier", "price": "15.49L", "mileage": 16, "safety": 90, "power": 170, "features": 88 },
+  { "model": "Mahindra XUV700", "price": "14.03L", "mileage": 15, "safety": 92, "power": 200, "features": 90 },
+  { "model": "MG Hector", "price": "14.73L", "mileage": 14, "safety": 85, "power": 170, "features": 87 },
+  { "model": "Hyundai Alcazar", "price": "16.10L", "mileage": 15, "safety": 84, "power": 159, "features": 85 },
+  { "model": "Jeep Compass", "price": "20.69L", "mileage": 14, "safety": 88, "power": 170, "features": 86 },
+  { "model": "Skoda Kodiaq", "price": "37.99L", "mileage": 13, "safety": 90, "power": 190, "features": 89 }
+],
   "safety": {
     "gncap_rating": "5-star",
     "airbags": 6,
     "safetyTechs": ["ESP", "ABS with EBD", "ADAS", "Hill Hold Control"]
-  }
+  },
+      "dealers": [
+        { "city": "Mumbai", "name": "Tata Motors - Andheri", "address": "Andheri, Mumbai", "phone": "+91-22-1234-5678", "hours": "10:00 AM - 7:00 PM" },
+        { "city": "Delhi", "name": "Tata Motors - Dwarka", "address": "Dwarka, Delhi", "phone": "+91-11-2345-6789", "hours": "10:00 AM - 7:00 PM" },
+        { "city": "Bangalore", "name": "Tata Motors - Whitefield", "address": "Whitefield, Bangalore", "phone": "+91-80-3456-7890", "hours": "10:00 AM - 8:00 PM" },
+        { "city": "Hyderabad", "name": "Tata Motors - Hitech City", "address": "Hitech City, Hyderabad", "phone": "+91-40-4567-8901", "hours": "10:00 AM - 7:00 PM" }
+      ]
 },{
   "id": 4,
   "slug": "tata-safari",
@@ -393,14 +428,96 @@
     "transmissionOptions": ["Manual", "Automatic"]
   },
   "variants": [
-    { "name": "XE", "fuel": "Diesel", "transmission": "Manual", "mileage": "16.3 kmpl", "price": "₹16.19L" },
-    { "name": "XZ+", "fuel": "Diesel", "transmission": "Automatic", "mileage": "14.5 kmpl", "price": "₹24.79L" }
-  ],
+    { "name": "XE", "fuel": "Diesel", "transmission": "Manual", "mileage": "16.3 kmpl", "price": 16.19 },
+    { "name": "XZ+", "fuel": "Diesel", "transmission": "Automatic", "mileage": "14.5 kmpl", "price": 24.79 }
+  ],"comparison": [
+  { "model": "Tata Safari", "price": "16.19L", "mileage": 16, "safety": 90, "power": 170, "features": 88 },
+  { "model": "Mahindra XUV700", "price": "14.03L", "mileage": 15, "safety": 92, "power": 200, "features": 90 },
+  { "model": "Hyundai Alcazar", "price": "16.10L", "mileage": 15, "safety": 84, "power": 159, "features": 85 },
+  { "model": "MG Hector Plus", "price": "17.50L", "mileage": 14, "safety": 85, "power": 170, "features": 87 },
+  { "model": "Toyota Innova Hycross", "price": "18.55L", "mileage": 21, "safety": 88, "power": 186, "features": 86 },
+  { "model": "Jeep Meridian", "price": "29.99L", "mileage": 16, "safety": 89, "power": 170, "features": 88 }
+],
+"gallery": {
+        "interior": [
+          "https://s7ap1.scene7.com/is/image/tatamotors/carbon-noir-theme-interior?$TT-614-400-S$&fit=crop&fmt=avif-alpha",
+          "https://s7ap1.scene7.com/is/image/tatamotors/sunroof-7?$BA-1920-925-S$&fit=crop&fmt=avif-alpha",
+          "https://s7ap1.scene7.com/is/image/tatamotors/ventilated-seats-3?$TT-614-400-D$&fit=crop&fmt=avif-alpha",
+          "https://s7ap1.scene7.com/is/image/tatamotors/arm-rest-2?$TT-614-400-S$&fit=crop&fmt=avif-alpha"
+        ],
+        "exterior": [
+          "https://s7ap1.scene7.com/is/image/tatamotors/safari-new?$BA-1920-925-D$&fit=crop&fmt=avif-alpha",
+          "https://s7ap1.scene7.com/is/image/tatamotors/StealthBlack-0-3?$PO-850-600-S$&fit=crop&fmt=avif-alpha",
+          "https://s7ap1.scene7.com/is/image/tatamotors/rear-14?$TT-614-400-D$&fit=crop&fmt=avif-alpha",
+          "https://s7ap1.scene7.com/is/image/tatamotors/power-tail-gate?$TT-614-420-S$&fit=crop&fmt=avif-alpha"
+        ]
+      },
+      
+      "specifications": {
+        "engine": [
+          { "type": "1.2L Turbo Petrol", "power": "120 HP @ 5000 rpm", "torque": "200 Nm @ 2000-3500 rpm", "maxSpeed": "185 km/h" },
+          { "type": "1.5L Diesel", "power": "110 HP @ 4000 rpm", "torque": "260 Nm @ 1400-2800 rpm", "maxSpeed": "175 km/h" },
+          { "type": "40 kWh Electric", "power": "127 kW", "torque": "245 Nm instant", "maxSpeed": "160 km/h" }
+        ],
+        "dimensions": {
+          "length": "3,996 mm",
+          "width": "1,821 mm",
+          "height": "1,606 mm",
+          "wheelbase": "2,498 mm",
+          "groundClearance": "200 mm",
+          "curb_weight": "1,210 kg (petrol), 1,275 kg (diesel), 1,440 kg (EV)",
+          "bootSpace": "350L",
+          "fuelTank": "50L (Petrol/Diesel), N/A (EV)"
+        },
+        "chassis": {
+          "suspension": "Independent double wishbone (Front), Torsion beam (Rear)",
+          "steering": "Electric Power Steering",
+          "brakes": "Disc (Front), Drum (Rear) with ABS+EBD",
+          "tyres": "215/60 R16 or 215/55 R17 (Optional)"
+        }
+      },
+      "features": {
+    "safety": [
+      "6 Airbags",
+      "ADAS Level 2",
+      "ABS with EBD",
+      "Electronic Stability Program",
+      "ISOFIX child seat mounts"
+    ],
+    "comfort": [
+      "Dual-zone climate control",
+      "Ventilated front seats",
+      "Panoramic glass roof",
+      "Wireless phone charging"
+    ],
+    "infotainment": [
+      "12.3-inch touchscreen infotainment",
+      "Fully digital instrument cluster",
+      "Connected car technology",
+      "OTA updates"
+    ],
+    "exterior": [
+      "LED DRLs and tail lamps",
+      "Flush door handles",
+      "Aero alloy wheels"
+    ],
+    "interior": [
+      "Premium sustainable upholstery",
+      "Ambient lighting",
+      "Flat-bottom steering wheel"
+    ]
+  },
   "safety": {
     "gncap_rating": "5-star",
     "airbags": 6,
     "safetyTechs": ["ESP", "Hill Descent Control", "ADAS"]
-  }
+  },
+      "dealers": [
+        { "city": "Mumbai", "name": "Tata Motors - Andheri", "address": "Andheri, Mumbai", "phone": "+91-22-1234-5678", "hours": "10:00 AM - 7:00 PM" },
+        { "city": "Delhi", "name": "Tata Motors - Dwarka", "address": "Dwarka, Delhi", "phone": "+91-11-2345-6789", "hours": "10:00 AM - 7:00 PM" },
+        { "city": "Bangalore", "name": "Tata Motors - Whitefield", "address": "Whitefield, Bangalore", "phone": "+91-80-3456-7890", "hours": "10:00 AM - 8:00 PM" },
+        { "city": "Hyderabad", "name": "Tata Motors - Hitech City", "address": "Hitech City, Hyderabad", "phone": "+91-40-4567-8901", "hours": "10:00 AM - 7:00 PM" }
+      ]
 },{
   "id": 5,
   "slug": "tata-curvv",
@@ -431,9 +548,29 @@
         "transmission": "Automatic"
       }
     ],
+    "gallery": {
+        "interior": [
+          "https://cars.tatamotors.lk/images/punch/gallery/gallery2.webp",
+          "https://cars.tatamotors.lk/images/punch/gallery/gallery3.webp",
+          "https://cars.tatamotors.lk/images/punch/gallery/gallery5.webp",
+          "https://cars.tatamotors.lk/images/punch/gallery/gallery6.webp"
+        ],
+        "exterior": [
+          "https://cars.tatamotors.lk/images/punch/gallery/gallery9.webp",
+          "https://cars.tatamotors.lk/images/punch/gallery/gallery10.webp",
+          "https://cars.tatamotors.lk/images/punch/gallery/gallery7.webp",
+          "https://cars.tatamotors.lk/images/punch/gallery/gallery7.webp"
+        ]
+      },
     "driveModes": ["Eco", "Sport"],
     "transmissionOptions": ["Automatic"]
-  }
+  },
+      "dealers": [
+        { "city": "Mumbai", "name": "Tata Motors - Andheri", "address": "Andheri, Mumbai", "phone": "+91-22-1234-5678", "hours": "10:00 AM - 7:00 PM" },
+        { "city": "Delhi", "name": "Tata Motors - Dwarka", "address": "Dwarka, Delhi", "phone": "+91-11-2345-6789", "hours": "10:00 AM - 7:00 PM" },
+        { "city": "Bangalore", "name": "Tata Motors - Whitefield", "address": "Whitefield, Bangalore", "phone": "+91-80-3456-7890", "hours": "10:00 AM - 8:00 PM" },
+        { "city": "Hyderabad", "name": "Tata Motors - Hitech City", "address": "Hitech City, Hyderabad", "phone": "+91-40-4567-8901", "hours": "10:00 AM - 7:00 PM" }
+      ]
 },{
   "id": 6,
   "slug": "tata-sierra",
@@ -497,6 +634,7 @@
       "tyres": "215/60 R17"
     }
   },
+  
   "features": {
     "safety": [
       "6 Airbags",
@@ -539,16 +677,19 @@
     ]
   },
   "gallery": {
-    "exterior": [
-      "https://via.placeholder.com/400x300?text=Sierra+Front",
-      "https://via.placeholder.com/400x300?text=Sierra+Side",
-      "https://via.placeholder.com/400x300?text=Sierra+Rear"
-    ],
-    "interior": [
-      "https://via.placeholder.com/400x300?text=Sierra+Dashboard",
-      "https://via.placeholder.com/400x300?text=Sierra+Interior"
-    ]
-  },
+        "interior": [
+          "https://cars.tatamotors.lk/images/punch/gallery/gallery2.webp",
+          "https://cars.tatamotors.lk/images/punch/gallery/gallery3.webp",
+          "https://cars.tatamotors.lk/images/punch/gallery/gallery5.webp",
+          "https://cars.tatamotors.lk/images/punch/gallery/gallery6.webp"
+        ],
+        "exterior": [
+          "https://cars.tatamotors.lk/images/punch/gallery/gallery9.webp",
+          "https://cars.tatamotors.lk/images/punch/gallery/gallery10.webp",
+          "https://cars.tatamotors.lk/images/punch/gallery/gallery7.webp",
+          "https://cars.tatamotors.lk/images/punch/gallery/gallery7.webp"
+        ]
+      },
   "comparison": [
     { "model": "Tata Sierra EV", "price": "15.0L", "range": 500, "safety": 90, "power": 170, "features": 88 },
     { "model": "MG ZS EV", "price": "18.98L", "range": 461, "safety": 85, "power": 176, "features": 82 },
