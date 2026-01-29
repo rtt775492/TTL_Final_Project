@@ -70,7 +70,7 @@ export default function ProjectDetail() {
         <NavBar />
         <div className="detail-container" style={{ textAlign: "center", padding: "60px 20px" }}>
           <h2>Project not found</h2>
-          <button className="back-btn" onClick={() => nav(-1)}>â† Back</button>
+          <button className="back-btn" onClick={() => nav("/login")}>â† Back</button>
         </div>
         <Footer />
       </div>
@@ -116,7 +116,7 @@ export default function ProjectDetail() {
 
       <div className="detail-container">
         
-        <button className="back-btn" onClick={() => nav(-1)}>
+        <button className="back-btn" onClick={() => nav("/login")}>
           Back to Projects
         </button>
 
@@ -258,8 +258,8 @@ export default function ProjectDetail() {
                     <BarChart data={performanceChartData} margin={{ top: 20, right: 30, left: 0, bottom: 60 }}>
                       <CartesianGrid strokeDasharray="3 3" stroke="#e0e0e0" />
                       <XAxis dataKey="name" angle={-45} textAnchor="end" height={100} />
-                      <YAxis yAxisId="left" label={{ value: "Power (PS)", angle: -90, position: "insideLeft" }} />
-                      <YAxis yAxisId="right" orientation="right" label={{ value: "Torque (Nm)", angle: 90, position: "insideRight" }} />
+                      <YAxis yAxisId="left" label={{ value: "Power (PS)", angle: -90, position: "insideLeft", dy:21 }} />
+                      <YAxis yAxisId="right" orientation="right" label={{ value: "Torque (Nm)", angle: 90, position: "insideRight" ,dy:20}} />
                       <Tooltip />
                       <Legend />
                       <Bar yAxisId="left" dataKey="power" fill="#1f3a93" name="Power (PS)" />

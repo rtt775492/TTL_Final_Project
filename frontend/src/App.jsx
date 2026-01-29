@@ -8,6 +8,9 @@ import UserPage from "./pages/UserPage";
 import ProjectsList from "./pages/ProjectList";
 import ProjectDetail from "./pages/ProjectDetail";
 import Unauthorized from "./pages/Unauthorized";
+
+import Dashboards from "./pages/Dashboards";
+
 import { ProtectedRoute, AdminRoute, UserRoute } from "./auth/ProtectedRoute";
 import "./App.css";
 
@@ -21,6 +24,11 @@ export default function App() {
         
         <Route path="/login" element={<Login />} />
 
+        <Route path="/" element={<Navigate to="/dashboard" />} />
+
+        
+        <Route path="/dashboard" element={<Dashboards/>} />
+
         
         <Route
           path="/user"
@@ -30,6 +38,8 @@ export default function App() {
             </UserRoute>
           }
         />
+
+
 
         
         <Route
