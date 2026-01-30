@@ -1,4 +1,3 @@
-
 import React, { useMemo, useState } from "react";
 
 import RAW_DATA from "../data/raw.json";    
@@ -12,6 +11,7 @@ import Utilization from "../components/Utilization.jsx";
 import SizeDiffsDiverging from "../components/SizeDiffsDiverging.jsx";
 
 import LastTwoDaysAnalytics from "../components/LastTwoDaysAnalytics.jsx";
+import CircularDailyDonuts from "../components/CircularDailyDonuts";
 
 
 
@@ -29,13 +29,13 @@ const normalized = useMemo(
 
   // If selected "from" date is less than available minDate
   if (from < minDate) {
-    alert("❌ Data is unavailable for dates before " + minDate);
+    alert("Data is unavailable for dates before " + minDate);
     return; // block state update
   }
 
   // If selected "to" date is greater than available maxDate (optional)
   if (to > maxDate) {
-    alert("❌ Data is unavailable for dates after " + maxDate);
+    alert("Data is unavailable for dates after " + maxDate);
     return;
   }
 
@@ -73,10 +73,10 @@ const normalized = useMemo(
       /> */}
 
       <DateRangePicker
-  from={range.from}
-  to={range.to}
-  onChange={handleRangeChange}
-/>
+        from={range.from}
+        to={range.to}
+        onChange={handleRangeChange}
+      />
 
 
       <LastTwoDaysAnalytics data={normalized} />
@@ -93,6 +93,7 @@ const normalized = useMemo(
           <CompositionStacked data={filtered} />
           <Utilization data={filtered} />
           <SizeDiffsDiverging data={filtered} />
+          <CircularDailyDonuts data={filtered} columns={4} />
         </>
       )}
 
